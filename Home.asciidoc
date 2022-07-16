@@ -1,5 +1,10 @@
 Welcome to the Asciidoc_test wiki!
 
+= 使用 AsciiDoc 编写文档 =
+Joe Bloggs <jbloggs@mymail.com>
+v2.0, February 2003:
+Rewritten for version 2 release.
+
 = 文档标题 (0级) =
 == 段落标题 (1级) ==
 === 段落标题 (2级) ===
